@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bilbingo Europa | Shared road bingo for European drives</title>
+    <meta name="description" content="Bilbingo Europa is a shared road bingo game for family car trips across Europe, with join codes, live boards, and mobile-first play.">
+    <meta name="theme-color" content="#f7efe2">
+    <meta property="og:title" content="Bilbingo Europa">
+    <meta property="og:description" content="A shared road bingo game for long European drives.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@iconscout/unicons@4.2.0/css/line.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Bilbingo Europa",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web",
+        "description": "A shared mobile-first road bingo game for family car trips across Europe.",
+        "isAccessibleForFree": true
+      }
+    </script>
+  </head>
+  <body data-theme="light">
+    <div id="app" class="app-root" aria-live="polite">
+      <main class="boot-screen" aria-busy="true">
+        <div class="boot-mark" aria-hidden="true">BE</div>
+        <p>Loading Bilbingo Europa</p>
+      </main>
+    </div>
+
+    <script src="data/supabaseConfig.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.4/dist/confetti.browser.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
